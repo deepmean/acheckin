@@ -91,3 +91,4 @@
 {"date_cst": "2026-11-29", "ts": "2026-11-29T16:41:29+08:00", "slot": "A", "success": true, "checked_in": true, "verdict": "今日已签到（不重复登录）", "via": "history"}
 {"date_cst": "2026-11-30", "ts": "2026-11-30T07:59:32+08:00", "slot": "A", "success": true, "checked_in": true, "verdict": "签到成功，新增额度已到账", "via": "socks5h://127.0.0.1:40000", "user_id": "622724", "username": "github_622724", "group": "default", "quota": 1037425496, "used_quota": 50074504}
 {"date_cst": "2026-11-30", "ts": "2026-11-30T15:57:58+08:00", "slot": "A", "success": true, "checked_in": true, "verdict": "今日已签到（不重复登录）", "via": "history"}
+{"date_cst": "2026-12-01", "ts": "2026-12-01T05:15:15+08:00", "slot": "A", "success": true, "checked_in": true, "verdict": "签到成功，新增额度已到账", "via": "socks5h://127.0.0.1:40000", "user_id": "622724", "username": "github_622724", "group": "default", "quota": 1049925496, "used_quota": 50074504}

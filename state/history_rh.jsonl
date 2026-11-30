@@ -116,3 +116,8 @@
 {"ts": "2026-11-30T07:59:37+08:00", "date_cst": "2026-11-30", "slot": "A", "account": "iris.lch@protonmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
 {"ts": "2026-11-30T07:59:39+08:00", "date_cst": "2026-11-30", "slot": "A", "account": "deepmean@protonmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
 {"ts": "2026-11-30T07:59:40+08:00", "date_cst": "2026-11-30", "slot": "A", "account": "deepmean8@protonmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
+{"ts": "2026-12-01T05:15:17+08:00", "date_cst": "2026-12-01", "slot": "A", "account": "rs.s.l.l.m.c.l@gmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
+{"ts": "2026-12-01T05:15:19+08:00", "date_cst": "2026-12-01", "slot": "A", "account": "iris66.lch@protonmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
+{"ts": "2026-12-01T05:15:20+08:00", "date_cst": "2026-12-01", "slot": "A", "account": "iris.lch@protonmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
+{"ts": "2026-12-01T05:15:21+08:00", "date_cst": "2026-12-01", "slot": "A", "account": "deepmean@protonmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
+{"ts": "2026-12-01T05:15:23+08:00", "date_cst": "2026-12-01", "slot": "A", "account": "deepmean8@protonmail.com", "success": true, "detail": "领取成功", "claimed": true, "amount": "30", "balance": 30.0}
