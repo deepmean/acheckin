@@ -2,6 +2,7 @@
 import importlib.util
 import json
 import os
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -9,6 +10,17 @@ from unittest.mock import patch
 
 
 class GateSiteSelectionTests(unittest.TestCase):
+    def test_workflow_passes_runninghub_pause_flag_to_gate(self):
+        workflow = Path(__file__).with_name(".github").joinpath("workflows", "checkin.yml")
+        text = workflow.read_text(encoding="utf-8")
+        gate_step = re.search(
+            r"(?ms)- name: Wait for today's random slot(?P<body>.*?run: python gate\.py)",
+            text,
+        )
+        self.assertIsNotNone(gate_step)
+        self.assertIn("RH_ENABLED: ${{ vars.RH_ENABLED || 'true' }}", gate_step.group("body"))
+        self.assertIn("steps.gate.outputs.rh == '1'", text)
+
     def test_disabled_dgb_does_not_block_completed_agentrouter(self):
         for enabled in (None, "false", "true"):
             with self.subTest(enabled=enabled), tempfile.TemporaryDirectory() as directory:

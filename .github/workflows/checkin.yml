@@ -53,6 +53,7 @@ jobs:
           HISTORY_FILES: state/history.jsonl,state/history_dgb.jsonl
           DGB_ENABLED: ${{ vars.DGB_ENABLED || 'false' }}
           DGB_ACCOUNTS: ${{ vars.DGB_ACCOUNT_NAMES || '["fjpg5som8g","deepmean"]' }}
+          RH_ENABLED: ${{ vars.RH_ENABLED || 'true' }}
           # RunningHub：gate 只需要邮箱做槽位判定，令牌仅给签到步骤
           RH_ACCOUNTS: ${{ vars.RH_ACCOUNT_EMAILS || '[]' }}
           MZJ_ACCOUNT_EMAILS: ${{ vars.MZJ_ACCOUNT_EMAILS || '' }}
