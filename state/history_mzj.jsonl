@@ -48,3 +48,6 @@
 {"ts": "2026-12-10T17:25:39+08:00", "date_cst": "2026-12-10", "slot": "B", "account": "rs.s.l.l.m.c.l@gmail.com", "success": true, "detail": "今日已领取", "claimed": false, "tokens": 50000, "expiry_days": 15}
 {"ts": "2026-12-10T17:25:41+08:00", "date_cst": "2026-12-10", "slot": "B", "account": "melody6001@proton.me", "success": true, "detail": "今日已领取", "claimed": false, "tokens": 50000, "expiry_days": 15}
 {"ts": "2026-12-10T17:25:43+08:00", "date_cst": "2026-12-10", "slot": "B", "account": "iris66.lch@protonmail.com", "success": true, "detail": "今日已领取", "claimed": false, "tokens": 50000, "expiry_days": 15}
+{"ts": "2026-12-11T11:17:55+08:00", "date_cst": "2026-12-11", "slot": "A", "account": "rs.s.l.l.m.c.l@gmail.com", "success": true, "detail": "签到成功", "claimed": true, "tokens": 50000, "expiry_days": 15}
+{"ts": "2026-12-11T11:17:57+08:00", "date_cst": "2026-12-11", "slot": "A", "account": "melody6001@proton.me", "success": true, "detail": "签到成功", "claimed": true, "tokens": 50000, "expiry_days": 15}
+{"ts": "2026-12-11T11:17:59+08:00", "date_cst": "2026-12-11", "slot": "A", "account": "iris66.lch@protonmail.com", "success": true, "detail": "签到成功", "claimed": true, "tokens": 50000, "expiry_days": 15}
